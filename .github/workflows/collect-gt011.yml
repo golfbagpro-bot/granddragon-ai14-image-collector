@@ -14,7 +14,7 @@ on:
       product_url:
         description: Public 1688 product detail URL
         required: true
-        default: https://detail.1688.com/offer/680006417994.html
+        default: https://detail.1688.com/offer/620920412.html
 permissions:
   contents: read
 jobs:
@@ -37,7 +37,7 @@ jobs:
       - name: Collect images
         env:
           PRODUCT_NO: ${{ github.event.inputs.product_no || 'GT-011' }}
-          PRODUCT_URL: ${{ github.event.inputs.product_url || 'https://detail.1688.com/offer/680006417994.html' }}
+          PRODUCT_URL: ${{ github.event.inputs.product_url || 'https://detail.1688.com/offer/620920412.html' }}
         run: |
           python scripts/collect_images.py --product-no "$PRODUCT_NO" --url "$PRODUCT_URL" --out output
       - name: Upload collection artifact
