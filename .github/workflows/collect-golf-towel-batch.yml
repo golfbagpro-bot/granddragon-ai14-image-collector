@@ -1,10 +1,15 @@
 name: AI-14 Batch Golf Towel Image Collection
 on:
+  push:
+    paths:
+      - 'queue/products.txt'
+      - '.github/workflows/collect-golf-towel-batch.yml'
+      - 'scripts/collect_batch.py'
   workflow_dispatch:
     inputs:
       products:
         description: "One product per line: GT-023|https://detail.1688.com/offer/....html"
-        required: true
+        required: false
         type: string
 permissions:
   contents: read
@@ -23,21 +28,26 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium
-      - name: Write product queue
+      - name: Write product queue when manually supplied
         env:
           PRODUCTS: ${{ inputs.products }}
         run: |
           mkdir -p queue
-          printf '%s\n' "$PRODUCTS" > queue/products.txt
-      - name: Collect up to 12 products
+          if [ -n "$PRODUCTS" ]; then
+            printf '%s\n' "$PRODUCTS" > queue/products.txt
+          fi
+      - name: Validate product queue
         run: |
           python - <<'PY'
           from pathlib import Path
-          rows=[x for x in Path("queue/products.txt").read_text().splitlines() if x.strip() and not x.lstrip().startswith("#")]
+          p=Path("queue/products.txt")
+          if not p.exists(): raise SystemExit("queue/products.txt is missing")
+          rows=[x for x in p.read_text().splitlines() if x.strip() and not x.lstrip().startswith("#")]
           if len(rows)>12: raise SystemExit("Maximum 12 products per batch.")
           if len(rows)<1: raise SystemExit("At least one product is required.")
           PY
-          python scripts/collect_batch.py --products-file queue/products.txt --out output
+      - name: Collect up to 12 products
+        run: python scripts/collect_batch.py --products-file queue/products.txt --out output
       - name: Upload original images and manifests
         if: always()
         uses: actions/upload-artifact@v4
