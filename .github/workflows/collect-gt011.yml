@@ -5,6 +5,7 @@ on:
       - '.github/workflows/collect-gt011.yml'
       - 'requirements.txt'
       - 'scripts/**'
+      - 'sources/**'
   workflow_dispatch:
     inputs:
       product_no:
