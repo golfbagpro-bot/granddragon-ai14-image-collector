@@ -3,7 +3,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse, urldefrag
 from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
 
-EXT = re.compile(r"\\.(?:jpe?g|png|webp|gif|bmp|avif)(?:[?#]|$)", re.I)
+EXT = re.compile(r"\.(?:jpe?g|png|webp|gif|bmp|avif)(?:[?#]|$)", re.I)
 SKIP = re.compile(r"(logo|icon|avatar|qrcode|sprite|banner|adservice)", re.I)
 
 def normalize(raw, base):
@@ -46,11 +46,11 @@ def main():
                   for(const e of document.querySelectorAll('img')){
                     add(e.currentSrc,'currentSrc',e.alt||''); add(e.src,'src',e.alt||'');
                     for(const k of ['data-src','data-lazy-src','data-original','data-ks-lazyload','data-img']) add(e.getAttribute(k),k,e.alt||'');
-                    const ss=e.getAttribute('srcset'); if(ss) for(const x of ss.split(',')) add(x.trim().split(/\\\\s+/)[0],'srcset',e.alt||'');
+                    const ss=e.getAttribute('srcset'); if(ss) for(const x of ss.split(',')) add(x.trim().split(/\s+/)[0],'srcset',e.alt||'');
                   }
                   for(const e of document.querySelectorAll('*')){
                     const bg=getComputedStyle(e).backgroundImage;
-                    if(bg&&bg!=='none') for(const m of bg.matchAll(/url\\(["']?(.*?)["']?\\)/g)) add(m[1],'backgroundImage','');
+                    if(bg&&bg!=='none') for(const m of bg.matchAll(/url\(["']?(.*?)["']?\)/g)) add(m[1],'backgroundImage','');
                   } return a;
                 }""")
                 for item in found:
@@ -67,14 +67,14 @@ def main():
                         if not resp.ok:
                             rec["download_status"] = f"http_{resp.status}"; continue
                         data, ctype = resp.body(), (resp.headers.get("content-type") or "").lower()
-                        if not (ctype.startswith("image/") or data.startswith((b"\\xff\\xd8\\xff", b"\\x89PNG", b"GIF8", b"RIFF"))):
+                        if not (ctype.startswith("image/") or data.startswith((b"\xff\xd8\xff", b"\x89PNG", b"GIF8", b"RIFF"))):
                             rec["download_status"] = "not_image_response"; continue
                         digest = hashlib.sha256(data).hexdigest()
                         if digest in hashes:
                             rec["download_status"] = "duplicate_content"; continue
                         hashes.add(digest); index += 1
                         ext = ".jpg"
-                        if "png" in ctype or data.startswith(b"\\x89PNG"): ext = ".png"
+                        if "png" in ctype or data.startswith(b"\x89PNG"): ext = ".png"
                         elif "webp" in ctype or data[8:12] == b"WEBP": ext = ".webp"
                         elif "gif" in ctype or data.startswith(b"GIF8"): ext = ".gif"
                         path = images / f"{a.product_no}_{index:03d}_{digest[:10]}{ext}"
