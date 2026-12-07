@@ -38,8 +38,9 @@ def main():
             page.evaluate("window.scrollTo(0, 0)")
             title, final_url = page.title(), page.url
             body = (page.locator("body").inner_text(timeout=10000) or "")[:10000]
-            if re.search(r"(验证码|安全验证|滑动验证|captcha|verify you are human|登录后查看)", body, re.I):
-                blocked = "Verification or sign-in wall detected; no bypass attempted."
+            login_hosts = ("login.taobao.com", "login.1688.com")
+            if any(host in urlparse(final_url).netloc.lower() for host in login_hosts) or re.search(r"(验证码|安全验证|滑动验证|captcha|verify you are human|登录后查看|扫码登录|密码登录)", body, re.I):
+                blocked = "1688 redirected to a sign-in or verification page; no bypass attempted. Product images were not collected."
             else:
                 found = page.evaluate("""() => {
                   const a=[]; const add=(u,source,alt='')=>{if(u)a.push({url:u,source,alt})};
