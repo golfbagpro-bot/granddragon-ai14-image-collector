@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - '.github/workflows/collect-gt011.yml'
+      - 'requirements.txt'
+      - 'scripts/**'
   workflow_dispatch:
     inputs:
       product_no:
