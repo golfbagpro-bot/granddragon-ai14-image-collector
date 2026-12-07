@@ -42,7 +42,7 @@ def main():
             login_hosts = ("login.taobao.com", "login.1688.com")
             final_host = urlparse(final_url).netloc.lower()
             denied_page = "punish" in final_url.lower() or re.search(r"(access denied|访问被拒绝|当前访问存在风险)", title + " " + body, re.I)
-            if any(host in final_host for host in login_hosts) or re.search(r"(验证码|安全验证|滑动验证|captcha|verify you are human|登录后查看|扫码登录|密码登录)", body, re.I):
+            if any(host in final_host for host in login_hosts) or re.search(r"(验证码|安全验证|滑动验证|captcha|verify you are human|请完成验证|访问过于频繁)", body, re.I):
                 blocked = "1688 redirected to a sign-in or verification page; no bypass attempted. Product images were not collected."
             elif denied_page:
                 blocked = "1688 anti-bot/access-denied page detected; no bypass attempted. Product images were not collected."
