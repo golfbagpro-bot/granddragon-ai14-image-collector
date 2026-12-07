@@ -1,0 +1,7 @@
+# Publicly exposed product image URLs verified from the GT-011 1688 listing page.
+# These are fallback candidates for ordinary image download; the workflow does not bypass login or anti-bot controls.
+https://cbu01.alicdn.com/img/ibank/10913140400_800350874.jpg_.webp
+https://cbu01.alicdn.com/img/ibank/10882719408_800350874.jpg_.webp
+https://cbu01.alicdn.com/img/ibank/10941611604_800350874.jpg_.webp
+https://cbu01.alicdn.com/img/ibank/10882728043_800350874.jpg_.webp
+https://cbu01.alicdn.com/img/ibank/10882698740_800350874.jpg_.webp
