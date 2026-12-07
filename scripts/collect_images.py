@@ -1,6 +1,7 @@
 import argparse, hashlib, json, re, time
 from pathlib import Path
 from urllib.parse import urljoin, urlparse, urldefrag
+import requests
 from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
 
 EXT = re.compile(r"\.(?:jpe?g|png|webp|gif|bmp|avif)(?:[?#]|$)", re.I)
@@ -93,6 +94,61 @@ def main():
             blocked = str(e)[:400]
         finally:
             context.close(); browser.close()
+    # Engine B: ordinary public HTTP/HTML parsing. This does not bypass login or anti-bot controls.
+    # Also accepts publicly exposed image URLs independently verified from the listing page.
+    source_file = Path("sources") / f"{a.product_no}-image-urls.txt"
+    fallback_urls = []
+    if source_file.exists():
+        fallback_urls.extend(line.strip() for line in source_file.read_text(encoding="utf-8").splitlines() if line.strip() and not line.startswith("#"))
+    try:
+        http = requests.get(a.url, headers={"User-Agent":"Mozilla/5.0 (compatible; AI14 product image collector)"}, timeout=25)
+        if http.ok and "1688.com" in urlparse(http.url).netloc.lower():
+            final_url = http.url
+            html = http.text
+            # Collect only image-host URLs from public page HTML; skip tiny UI assets.
+            for raw in re.findall(r'https?:\\?/\\?/[^\\s\\\"\'<>]+', html):
+                raw = raw.replace("\\\\/", "/").rstrip("),;")
+                if ("alicdn.com" in raw or "1688.com" in raw) and EXT.search(raw) and not SKIP.search(raw):
+                    fallback_urls.append(raw)
+        elif http.status_code in (401,403,429):
+            blocked = (blocked or "") + f" HTTP fallback returned {http.status_code}; no access-control bypass attempted."
+    except Exception as e:
+        blocked = (blocked or "") + f" HTTP fallback error: {str(e)[:180]}"
+
+    existing = {r["url"] for r in records}
+    for raw in fallback_urls:
+        url = normalize(raw, a.url)
+        if not url or url in existing or SKIP.search(url):
+            continue
+        existing.add(url)
+        records.append({"url":url,"source":"http_html_or_verified_public_image_url","alt":"",
+                        "likely_image":True,"download_status":"not_attempted"})
+
+    # Shared downloader for fallback candidates; browser downloads already collected remain deduplicated.
+    next_index = sum(1 for r in records if r.get("download_status") == "downloaded")
+    for rec in [r for r in records if r.get("download_status") == "not_attempted" and r.get("likely_image")][:120]:
+        try:
+            response = requests.get(rec["url"], headers={"User-Agent":"Mozilla/5.0","Referer":a.url}, timeout=25)
+            ctype = (response.headers.get("content-type") or "").lower()
+            data = response.content
+            if response.status_code != 200 or not (ctype.startswith("image/") or data.startswith((b"\\xff\\xd8\\xff",b"\\x89PNG",b"GIF8",b"RIFF"))):
+                rec["download_status"] = f"http_{response.status_code}_or_not_image"
+                continue
+            digest = hashlib.sha256(data).hexdigest()
+            if digest in hashes:
+                rec["download_status"] = "duplicate_content"
+                continue
+            hashes.add(digest); next_index += 1
+            ext = ".jpg"
+            if "png" in ctype or data.startswith(b"\\x89PNG"): ext = ".png"
+            elif "webp" in ctype or data[8:12] == b"WEBP": ext = ".webp"
+            elif "gif" in ctype or data.startswith(b"GIF8"): ext = ".gif"
+            path = images / f"{a.product_no}_{next_index:03d}_{digest[:10]}{ext}"
+            path.write_bytes(data)
+            rec.update(download_status="downloaded",file=str(path),bytes=len(data),sha256=digest)
+        except Exception as e:
+            rec.update(download_status="error",error=str(e)[:200])
+
     manifest = {"product_no":a.product_no,"requested_url":a.url,"final_url":final_url,
                 "page_title":title,"http_status":status,"collected_at_utc":time.strftime("%Y-%m-%dT%H:%M:%SZ",time.gmtime()),
                 "blocked_reason":blocked,"image_candidates":len(records),
