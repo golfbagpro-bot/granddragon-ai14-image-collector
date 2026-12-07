@@ -1,15 +1,18 @@
-name: AI-14 Manual Image Collection
+name: AI-14 GT-023 Image Collection
 on:
+  push:
+    paths:
+      - '.github/workflows/collect-gt011.yml'
   workflow_dispatch:
     inputs:
       product_no:
         description: Product number
         required: true
-        default: GT-012
+        default: GT-023
       product_url:
         description: Public 1688 product detail URL
         required: true
-        default: https://detail.1688.com/offer/771883447033.html
+        default: https://detail.1688.com/offer/1051400417875.html
 permissions:
   contents: read
 jobs:
@@ -31,8 +34,8 @@ jobs:
         run: python -m py_compile scripts/collect_images.py
       - name: Collect images
         env:
-          PRODUCT_NO: ${{ github.event.inputs.product_no || 'GT-012' }}
-          PRODUCT_URL: ${{ github.event.inputs.product_url || 'https://detail.1688.com/offer/771883447033.html' }}
+          PRODUCT_NO: ${{ github.event.inputs.product_no || 'GT-023' }}
+          PRODUCT_URL: ${{ github.event.inputs.product_url || 'https://detail.1688.com/offer/1051400417875.html' }}
         run: |
           python scripts/collect_images.py --product-no "$PRODUCT_NO" --url "$PRODUCT_URL" --out output
       - name: Upload collection artifact
