@@ -1,1 +1,1 @@
-playwright==1.52.0\n
+playwright==1.52.0
