@@ -1,0 +1,29 @@
+name: AI-14 Direct CDN Image Download Smoke Test
+on:
+  push:
+    paths:
+      - 'scripts/test_cdn_download.py'
+      - 'sources/GT-*-image-urls.txt'
+      - '.github/workflows/test-cdn-download.yml'
+permissions:
+  contents: read
+jobs:
+  test-cdn:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install requests
+        run: pip install requests
+      - name: Download previously verified public CDN URLs
+        run: python scripts/test_cdn_download.py
+      - name: Upload downloaded image proof
+        uses: actions/upload-artifact@v4
+        with:
+          name: ai14-direct-cdn-smoke-test
+          path: cdn_smoke_test/
+          if-no-files-found: error
+          retention-days: 14
