@@ -1,0 +1,24 @@
+# Product: GT-073
+# Product page: https://detail.1688.com/offer/833464204001.html
+# Source: 1688 product detail page gallery image URLs extracted on 2026-12-09
+# These are product gallery images only; UI icons and SVGs excluded.
+https://cbu01.alicdn.com/img/ibank/O1CN011iGEYv1DXYb10D9h0_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN017mdq1p1DXYV4mo3D8_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01biqcNi1DXYViproeT_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01vmABN81DXYV36z7XD_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01eYO2La1DXYV3e4l1y_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01rPSEE61DXYV1Ulkvn_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01mhY2co1DXYV1ULdic_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN011pPAOf1DXYVkYKQHh_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01e8MmN01DXYVhSGUf0_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01kpKwlm1DXYVlTLnDX_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01fE5ByD1DXYVj1UZI2_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01GxWhXl1DXYV31S08h_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01u6cN6U1DXYVj1U6CY_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN016c9H2Q1DXYVjUiXRH_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01rMB3Ro1DXYV3deYqo_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01NI646h1DXYVcLmBW6_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01tGV1Ti1DXYVlHZV7O_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN018yXbzC1DXYVjZETxd_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01kpCJi01DXYV3dfIaa_!!963170226-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01uMVqgk1DXYVhSHy8i_!!963170226-0-cib.jpg
