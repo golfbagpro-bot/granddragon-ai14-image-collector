@@ -1,0 +1,10 @@
+# Product: GT-074
+# Product page: https://detail.1688.com/offer/593397709120.html
+# Source: 1688 product detail page gallery image URLs extracted on 2026-12-09
+# These are product gallery images only; UI icons and SVGs excluded.
+https://cbu01.alicdn.com/img/ibank/O1CN01tapmWAD1jeC24uCu_!!6000000002319-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01zogxZZ2AAht9VaqVT_!!2200572148163-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01pdlPpg2AAht9Vb78T_!!2200572148163-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01V4nsN42AAht85X8Sz_!!2200572148163-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/11078569950_2001905963.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01vCOyQN2AAhtAj57gG_!!2200572148163-0-cib.jpg
