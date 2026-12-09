@@ -1,9 +1,1 @@
-GT-058|https://detail.1688.com/offer/598687931787.html
-GT-067|https://detail.1688.com/offer/700953298457.html
-GT-068|https://detail.1688.com/offer/993404244975.html
-GT-069|https://detail.1688.com/offer/695192054337.html
-GT-070|https://detail.1688.com/offer/653399041096.html
-GT-071|https://detail.1688.com/offer/660145247144.html
-GT-072|https://detail.1688.com/offer/771685471152.html
-GT-073|https://detail.1688.com/offer/833464204001.html
-GT-074|https://detail.1688.com/offer/593397709120.html
+GT-074|https://detail.1688.com/offer/1032154808187.html
