@@ -1,0 +1,9 @@
+# Product: GT-061
+# Product page: https://detail.1688.com/offer/1010655929151.html
+# Source: 1688 product detail page gallery image URLs extracted on 2026-12-09
+# These are product gallery images only; UI icons and SVGs excluded.
+https://cbu01.alicdn.com/img/ibank/O1CN015N3cxb26ipEpbzB4Q_!!979277696-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN010ANakb26ipEqDaEiH_!!979277696-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01vGjvKn26ipEqDdelH_!!979277696-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN0118x3nk26ipEq2yJW1_!!979277696-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01WrynXS26ipEqCtYTl_!!979277696-0-cib.jpg
