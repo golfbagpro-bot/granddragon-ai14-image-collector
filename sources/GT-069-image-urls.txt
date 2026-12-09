@@ -1,9 +1,10 @@
 # Product: GT-069
-# Product page: https://detail.1688.com/offer/833018834018.html
+# Product page: https://detail.1688.com/offer/695192054337.html
 # Source: 1688 product detail page gallery image URLs extracted on 2026-12-09
+# Product: Microfiber golf towel with carabiner; 30x30 / 40x30 cm; listing-stated 420g attribute.
 # These are product gallery images only; UI icons and SVGs excluded.
-https://cbu01.alicdn.com/img/ibank/O1CN0141vbzS1afYaDCfcOw_!!992593357-0-cib.jpg
-https://cbu01.alicdn.com/img/ibank/O1CN0151zDre1afYa8TD9To_!!992593357-0-cib.jpg
-https://cbu01.alicdn.com/img/ibank/O1CN01stvZ3G1afYaBiJaxG_!!992593357-0-cib.jpg
-https://cbu01.alicdn.com/img/ibank/O1CN01SvE4Dd1afYaAV3rYV_!!992593357-0-cib.jpg
-https://cbu01.alicdn.com/img/ibank/O1CN013VHWPA1afYaBiJjKx_!!992593357-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01cdKIaB1YmlhamJVZ2_!!4611686018427382814-0-cbu_common_content.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN019mMhcQ1gRi687yV5Z_!!3483344139-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN0199ZV4e1gRi65sLik3_!!3483344139-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN013EhVeE1gRi68tYjIg_!!3483344139-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01C3wApk1gRi6DJleh5_!!3483344139-0-cib.jpg
