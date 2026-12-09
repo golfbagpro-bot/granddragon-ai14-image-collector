@@ -1,0 +1,9 @@
+# Product: GT-058
+# Product page: https://detail.1688.com/offer/541236285370.html
+# Source: 1688 product detail page gallery image URLs extracted on 2026-12-09
+# These are product gallery images only; UI icons and SVGs excluded.
+https://cbu01.alicdn.com/img/ibank/O1CN01xAWiNz1y5sUFIUMdv_!!2177676528-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01Y1bNhl1y5sUG8gNTa_!!2177676528-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN013e6znV1y5sUFCrvmw_!!2177676528-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01wc9a3O1y5sUDHOyk2_!!2177676528-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01rVlTzE1y5sXgKL9AS_!!2177676528-0-cib.jpg
