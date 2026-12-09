@@ -1,0 +1,14 @@
+# Product: GT-056
+# Product page: https://detail.1688.com/offer/820561662661.html
+# Source: 1688 product detail page gallery image URLs extracted on 2026-12-09
+# These are product gallery images only; UI icons and SVGs excluded.
+https://cbu01.alicdn.com/img/ibank/O1CN01QxNtAM21353F3ggz9_!!2200600416928-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01l0OKDq2134v5tmDYW_!!2200600416928-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01TbJ2c12134v2XZbNt_!!2200600416928-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01rvgiEG2134v2XEzRo_!!2200600416928-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01e14in52134v7myJyS_!!2200600416928-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN0128nJ3p2134v998Mbf_!!2200600416928-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01i0kQQ72134v4xc61m_!!2200600416928-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN018k1mF92134v2XcHwV_!!2200600416928-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01bSuFSZ2134v5i46RK_!!2200600416928-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN015qtpCD2134v55SDBq_!!2200600416928-0-cib.jpg
