@@ -1,10 +1,14 @@
 # Product: GT-074
-# Product page: https://detail.1688.com/offer/593397709120.html
+# Product page: https://detail.1688.com/offer/1032154808187.html
 # Source: 1688 product detail page gallery image URLs extracted on 2026-12-09
+# Product: Microfiber golf ball cleaning towel; 14x14 cm; 400 listing gram-weight field; printed logo; hanging towel.
 # These are product gallery images only; UI icons and SVGs excluded.
-https://cbu01.alicdn.com/img/ibank/O1CN01tapmWAD1jeC24uCu_!!6000000002319-0-cib.jpg
-https://cbu01.alicdn.com/img/ibank/O1CN01zogxZZ2AAht9VaqVT_!!2200572148163-0-cib.jpg
-https://cbu01.alicdn.com/img/ibank/O1CN01pdlPpg2AAht9Vb78T_!!2200572148163-0-cib.jpg
-https://cbu01.alicdn.com/img/ibank/O1CN01V4nsN42AAht85X8Sz_!!2200572148163-0-cib.jpg
-https://cbu01.alicdn.com/img/ibank/11078569950_2001905963.jpg
-https://cbu01.alicdn.com/img/ibank/O1CN01vCOyQN2AAhtAj57gG_!!2200572148163-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01rknLaE1KEVTRjqxXy_!!977121132-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01H3eFgo1KEVTRPpz0X_!!977121132-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01w8EieJ1KEVTS0Omh3_!!977121132-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01Vbhjd81KEVTS0PzVF_!!977121132-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01Oq5J331KEVTSxkarF_!!977121132-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01v3DUKL1KEVTRQEQAw_!!977121132-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01UtINDv1KEVTRbUXov_!!977121132-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01nFSdhT1KEVTRbXtk3_!!977121132-0-cib.jpg
+https://cbu01.alicdn.com/img/ibank/O1CN01NPC5nq1KEVTRkJtZy_!!977121132-0-cib.jpg
